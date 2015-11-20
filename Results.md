@@ -9,8 +9,8 @@ least one attempt at fuzzing, and that there are currently no
     <tr>
       <td>Plugin</td>
       <td>Status</td>
-	  <td>Patch</td>
-	  <td>Results</td>
+      <td>Patch</td>
+      <td>Results</td>
     </tr>
   </thead>
   <tbody>
@@ -61,7 +61,11 @@ least one attempt at fuzzing, and that there are currently no
       <td><a href="https://github.com/fusiyuan2010/CSC">CSC</a></td>
       <td>Vulnerable</td>
       <td></td>
-      <td>Lots of issues found and reported, awaiting fixes.</td>
+      <td>
+        <ul>
+          <li>Lots of issues found and <a href="https://github.com/fusiyuan2010/CSC/issues/7">reported</a>, awaiting fixes.</li>
+        </ul>
+      </td>
     </tr>
 
     <tr>
