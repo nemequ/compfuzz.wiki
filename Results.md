@@ -105,7 +105,7 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
-      <td><a href="http://fastlz.org/">Gipfeli</a></td>
+      <td><a href="https://github.com/google/gipfeli">Gipfeli</a></td>
       <td></td>
       <td></td>
       <td></td>
