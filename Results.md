@@ -77,9 +77,13 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://bitbucket.org/attila_afra/doboz">Doboz</a></td>
+      <td>Vulnerable</td>
       <td></td>
-      <td></td>
-      <td></td>
+      <td>
+        <ul>
+          <li>Issue found and reported on 2015-11-21, awaiting a fix.</li>
+        </ul>
+      </td>
     </tr>
 
     <tr>
