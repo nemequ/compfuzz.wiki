@@ -233,7 +233,7 @@ least one attempt at fuzzing, and that there are currently no
     <tr>
       <td><a href="https://github.com/richox/libzling">zling</a></td>
       <td>Vulnerable</td>
-      <td></td>
+      <td><a href="https://github.com/nemequ/compfuzz/tree/master/libraries/zling/patches">Patch</a></td>
       <td>
         <ul>
           <li><a href="https://github.com/richox/libzling/issues/10">richox/libzling#10</a></li>
