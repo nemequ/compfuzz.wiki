@@ -91,9 +91,13 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://fastlz.org/">FastLZ</a></td>
+      <td>OK</td>
       <td></td>
-      <td></td>
-      <td></td>
+      <td>
+        <ul>
+          <li>One cycle completed as part of the effort to test Squash's plugins</li>
+        </ul>
+      </td>
     </tr>
 
     <tr>
