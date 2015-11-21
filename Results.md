@@ -235,7 +235,9 @@ least one attempt at fuzzing, and that there are currently no
       <td>Vulnerable</td>
       <td></td>
       <td>
-        <li><a href="https://github.com/richox/libzling/issues/10">richox/libzling#10</a></li>
+        <ul>
+          <li><a href="https://github.com/richox/libzling/issues/10">richox/libzling#10</a></li>
+        </ul>
       </td>
     </tr>
 
