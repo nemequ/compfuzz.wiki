@@ -7,10 +7,13 @@ least one attempt at fuzzing, and that there are currently no
 <table>
   <thead>
     <tr>
-      <td>Plugin</td>
-      <td>Status</td>
-      <td>Patch</td>
-      <td>Results</td>
+      <td rowspan="2">Plugin</td>
+      <td rowspan="2">Status</td>
+      <td colspan="2">Results</td>
+    </tr>
+    <tr>
+      <td>Date</td>
+      <td>Description</td>
     </tr>
   </thead>
   <tbody>
@@ -31,23 +34,15 @@ least one attempt at fuzzing, and that there are currently no
     <tr>
       <td><a href="http://libbsc.com/">BSC</a></td>
       <td>Vulnerable</td>
-      <td></td>
-      <td>
-        <ul>
-          <li><a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">m^2 has had some results</a></li>
-        </ul>
-      </td>
+      <td>2015-11-16</td>
+      <td>m^2 <a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">found some issues</a> which have not yet been fixed</td>
     </tr>
 
     <tr>
       <td><a href="http://bzip.org/">bzip2</a></td>
       <td>OK</td>
-      <td><a href="https://github.com/nemequ/compfuzz/tree/master/libraries/bzip2/patches">Patch</a></td>
-      <td>
-        <ul>
-          <li>Hanno Böck has done <a href="https://fuzzing-project.org/software.html">some testing</a></li>
-        </ul>
-      </td>
+      <td>Unknown</td>
+      <td>Hanno Böck has done <a href="https://fuzzing-project.org/software.html">some testing</a>, no results</td>
     </tr>
 
     <tr>
@@ -61,29 +56,21 @@ least one attempt at fuzzing, and that there are currently no
       <td><a href="https://github.com/fusiyuan2010/CSC">CSC</a></td>
       <td>Vulnerable</td>
       <td></td>
-      <td>
-        <ul>
-          <li>Lots of issues found and <a href="https://github.com/fusiyuan2010/CSC/issues/7">reported</a>, awaiting fixes.</li>
-        </ul>
-      </td>
+      <td>Lots of issues found and <a href="https://github.com/fusiyuan2010/CSC/issues/7">reported</a>, awaiting fixes.</td>
     </tr>
 
     <tr>
       <td><a href="https://github.com/centaurean/density">DENSITY</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>OK</td>
+      <td>2015-11-16</td>
+      <td>m^2 <a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">found some issues</a></td>
     </tr>
 
     <tr>
       <td><a href="https://bitbucket.org/attila_afra/doboz">Doboz</a></td>
       <td>Vulnerable</td>
-      <td></td>
-      <td>
-        <ul>
-          <li>Issue found and reported on 2015-11-21, awaiting a fix.</li>
-        </ul>
-      </td>
+      <td>2015-11-21</td>
+      <td>Issue found and reported on 2015-11-21, awaiting a fix.</td>
     </tr>
 
     <tr>
@@ -96,12 +83,8 @@ least one attempt at fuzzing, and that there are currently no
     <tr>
       <td><a href="http://fastlz.org/">FastLZ</a></td>
       <td>OK</td>
-      <td></td>
-      <td>
-        <ul>
-          <li>One cycle completed as part of the effort to test Squash's plugins</li>
-        </ul>
-      </td>
+      <td>2015-11-20</td>
+      <td>One cycle completed as part of the effort to test Squash's plugins</td>
     </tr>
 
     <tr>
@@ -212,23 +195,15 @@ least one attempt at fuzzing, and that there are currently no
     <tr>
       <td><a href="https://bitbucket.org/tkatchev/yalz77">yalz77</a></td>
       <td>OK</td>
-      <td></td>
-      <td>
-        <ul>
-          <li>Several issues found, <a href="https://bitbucket.org/tkatchev/yalz77/commits/07b5d3df427e981ee5cfb25094af1b731b14ed44">fixed</a>.</li>
-        </ul>
-      </td>
+      <td>2015-09-18</td>
+      <td>Several issues found, <a href="https://bitbucket.org/tkatchev/yalz77/commits/07b5d3df427e981ee5cfb25094af1b731b14ed44">fixed</a>.</td>
     </tr>
 
     <tr>
       <td><a href="http://zlib.net/">zlib</a></td>
       <td>OK</td>
-      <td><a href="https://github.com/nemequ/compfuzz/tree/master/libraries/zlib/patches">Patch</a></td>
-      <td>
-        <ul>
-          <li>Hanno Böck has done <a href="https://fuzzing-project.org/software.html">some testing</a></li>
-        </ul>
-      </td>
+      <td>Unknown</td>
+      <td>Hanno Böck has done <a href="https://fuzzing-project.org/software.html">some testing</a></td>
     </tr>
 
     <tr>
@@ -241,34 +216,22 @@ least one attempt at fuzzing, and that there are currently no
     <tr>
       <td><a href="https://github.com/richox/libzling">zling</a></td>
       <td>Vulnerable</td>
-      <td><a href="https://github.com/nemequ/compfuzz/tree/master/libraries/zling/patches">Patch</a></td>
-      <td>
-        <ul>
-          <li><a href="https://github.com/richox/libzling/issues/10">richox/libzling#10</a></li>
-        </ul>
-      </td>
+      <td>2015-02-11</td>
+      <td>Many issues found and <a href="https://github.com/richox/libzling/issues/10">reported</a></td>
     </tr>
 
     <tr>
       <td><a href="http://mattmahoney.net/dc/zpaq.html">zpaq</a></td>
       <td>OK</td>
-      <td></td>
-      <td>
-        <ul>
-          <li>Several issues found, <a href="https://github.com/zpaq/zpaq/commit/176df1f453a9bcebc794bb928e5aff1c9e9d5585">fix released</a>.</li>
-        </ul>
-      </td>
+      <td>2015-02-11</td>
+      <td>Several issues found, <a href="https://github.com/zpaq/zpaq/commit/176df1f453a9bcebc794bb928e5aff1c9e9d5585">fix released</a>.</td>
     </tr>
 
     <tr>
       <td><a href="https://github.com/Cyan4973/zstd">zstd</a></td>
       <td>OK</td>
-      <td></td>
-      <td>
-        <ul>
-          <li>Some issues have been found, which have been <a href="https://github.com/Cyan4973/zstd/commit/8f86c700cdb9190901613124100c9be4c6e69827">fixed</a></li>
-        </ul>
-      </td>
+      <td>2015-10-13</td>
+      <td><a href="https://github.com/Cyan4973/zstd/commit/8f86c700cdb9190901613124100c9be4c6e69827">Fixed</a></td>
     </tr>
   </tbody>
 </table>
