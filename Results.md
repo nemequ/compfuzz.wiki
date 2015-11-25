@@ -156,11 +156,11 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/richgel999/lzham_codec/">LZHAM</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Vulnerable</td>
+      <td><a href="http://encode.ru/threads/2384-Fuzz-testing?p=45742&viewfull=1#post45742">2015-11-25</a></td>
+      <td>Yes</td>
+      <td>No</td>
+      <td>Evan Nemerson</td>
     </tr>
 
     <tr>
