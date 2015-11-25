@@ -210,11 +210,11 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/johnezang/pithy">Pithy</a></td>
+      <td>Vulnerable</td>
+      <td>2015-11-26</td>
+      <td>Yes</td>
       <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Evan Nemerson</td>
     </tr>
 
     <tr>
