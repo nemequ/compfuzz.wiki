@@ -65,11 +65,18 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
-      <td><a href="https://github.com/fusiyuan2010/CSC">CSC</a></td>
-      <td>Vulnerable</td>
+      <td rowspan="2"><a href="https://github.com/fusiyuan2010/CSC">CSC</a></td>
+      <td rowspan="2">Vulnerable</td>
       <td><a href="https://github.com/fusiyuan2010/CSC/issues/7">2015-10-04</a></td>
       <td>Yes</td>
-      <td>None yet</td>
+      <td><a href="https://github.com/fusiyuan2010/CSC/commit/3f0b586cb33216523cbb5130ba911c5d39940a15">2015-12-29</a></td>
+      <td>Evan Nemerson</td>
+    </tr>
+
+    <tr>
+      <td><a href="https://github.com/fusiyuan2010/CSC/issues/7">2016-01-06</a></td>
+      <td>Yes</td>
+      <td></td>
       <td>Evan Nemerson</td>
     </tr>
 
@@ -273,10 +280,10 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/richox/libzling">zling</a></td>
-      <td>Vulnerable</td>
+      <td></td>
       <td><a href="https://github.com/richox/libzling/issues/10">2015-02-11</a></td>
       <td>Yes</td>
-      <td>None yet</td>
+      <td><a href="https://github.com/richox/libzling/commit/3028e100e5983219998fd08f9df53ba80be47429">2015-12-24</a></td>
       <td>Evan Nemerson</td>
     </tr>
 
