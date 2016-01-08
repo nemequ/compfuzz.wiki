@@ -7,7 +7,7 @@ least one attempt at fuzzing, and that there are currently no
 <table>
   <thead>
     <tr>
-      <td rowspan="2">Plugin</td>
+      <td rowspan="2">Codec</td>
       <td rowspan="2">Status</td>
       <td colspan="4">Results</td>
     </tr>
