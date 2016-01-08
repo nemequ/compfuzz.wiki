@@ -20,6 +20,24 @@ least one attempt at fuzzing, and that there are currently no
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://developer.apple.com/library/prerelease/ios/documentation/Performance/Reference/Compression/index.html">Apple API</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="http://balz.sourceforge.net/">BALZ</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://github.com/jibsen/brieflz">BriefLZ</a></td>
       <td>OK</td>
       <td></td>
@@ -81,6 +99,15 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="https://github.com/ebiggers/libdeflate">libdeflate</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://github.com/centaurean/density">DENSITY</a></td>
       <td>?</td>
       <td><a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">2015-11-16</a></td>
@@ -117,7 +144,25 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="http://freearc.org/Research.aspx">FreeArc</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://github.com/google/gipfeli">Gipfeli</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="http://encode.ru/threads/1909-Tree-alpha-v0-1-download">GLZA</a></td>
       <td></td>
       <td></td>
       <td></td>
@@ -135,8 +180,44 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="https://software.intel.com/en-us/articles/igzip-a-high-performance-deflate-compressor-with-optimizations-for-genomic-data">igzip</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="https://software.intel.com/en-us/node/503340">IPP</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://cyan4973.github.io/lz4/">LZ4</a></td>
       <td>OK</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="https://github.com/inikep/lz5">LZ5</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="https://github.com/anthrotype/lzcomp/tree/master/mtx">lzcomp</a></td>
+      <td></td>
       <td></td>
       <td></td>
       <td></td>
@@ -171,6 +252,15 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="http://www.matcode.com/lzmat.htm">LZMAT</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://en.wikipedia.org/wiki/LZJB">LZJB</a></td>
       <td></td>
       <td></td>
@@ -190,6 +280,33 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.oberhumer.com/opensource/lzo/">LZO</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="http://www.oberhumer.com/products/lzo-professional/">LZO Professional</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="https://sites.google.com/site/powturbo/">LzTurbo</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="https://github.com/mathieuchartier/mcm">MCM</a></td>
       <td></td>
       <td></td>
       <td></td>
@@ -234,6 +351,15 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="http://1wt.eu/projects/libslz/">SLZ</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://google.github.io/snappy/">Snappy</a></td>
       <td></td>
       <td></td>
@@ -243,7 +369,34 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="http://www.radgametools.com/oodle.htm">Oodle</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://github.com/ShaneWF/wflz">wfLZ</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="http://wimlib.net/">wimlib</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td><a href="http://msdn.microsoft.com/en-us/library/windows/hardware/ff552127%28v=vs.85%29.aspx">Windows API</a></td>
       <td></td>
       <td></td>
       <td></td>
@@ -288,6 +441,15 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="https://github.com/google/zopfli">Zopfli</a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="http://mattmahoney.net/dc/zpaq.html">zpaq</a></td>
       <td>OK</td>
       <td>2015-02-11</td>
@@ -310,6 +472,15 @@ least one attempt at fuzzing, and that there are currently no
       <td>Yes</td>
       <td>?</td>
       <td>m^2</td>
+    </tr>
+
+    <tr>
+      <td><a href=""></a></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
     </tr>
   </tbody>
 </table>
