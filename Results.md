@@ -253,11 +253,11 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.matcode.com/lzmat.htm">LZMAT</a></td>
+      <td>Vulnerable</td>
+      <td>2013-09-11</td>
+      <td>Yes</td>
       <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>Evan Nemerson</td>
     </tr>
 
     <tr>
