@@ -208,7 +208,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td rowspan="2"><a href="https://github.com/inikep/lz5">LZ5</a></td>
-      <td rowspan="2"></td>
+      <td rowspan="2">OK</td>
       <td><a href="http://encode.ru/threads/2347-LZ5-a-modification-of-LZ4-which-gives-a-better-ratio-at-cost-of-slower-compression?p=45835&viewfull=1#post45835">2015-12-05</a></td>
       <td>Yes</td>
       <td><a href="https://github.com/inikep/lz5/commit/95b068ee0e3bdd5e81c9ab4ad29f506ba848da1f">2015-12-05</a></td>
