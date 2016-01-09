@@ -1,5 +1,15 @@
 ## Results
 
+This page contains a list of known audits (generally, though not necessarily, fuzzing) of compression codecs, conducted both as part of this project and by others.  It will probably never be exhaustive, but we will try to come as close as we can.
+
+Possible values for the status column are:
+
+* Unknown — there is insufficient information available to come to a conclusion.  You can think of it as a "TODO" item for us to fuzz, or ["Help Wanted"](https://github.com/nemequ/compfuzz/wiki/HowTo).
+* OK — the implementation has been tested and no issues were found.  Note that this doesn't necessarily mean no issues were present, merely that we have no security-related grounds to recommend against using the codec.
+* Undisclosed — vulnerabilities exist, but have not yet been disclosed to anyone other than the author.
+* Vulnerable — vulnerabilities have been publicly disclosed, but the code has not been fixed yet.
+* Abandoned — there are known vulnerablities, but the project is no longer active and is unlikely to receive any security fixes.
+
 Note that "OK" doesn't mean "no issues", it means there has been at
 least one attempt at fuzzing, and that there are currently no
 **known** issues.
@@ -21,7 +31,7 @@ least one attempt at fuzzing, and that there are currently no
   <tbody>
     <tr>
       <td><a href="https://developer.apple.com/library/prerelease/ios/documentation/Performance/Reference/Compression/index.html">Apple API</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -30,7 +40,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://balz.sourceforge.net/">BALZ</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -48,7 +58,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/google/brotli">Brotli</a></td>
-      <td></td>
+      <td>OK</td>
       <td></td>
       <td></td>
       <td></td>
@@ -57,7 +67,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://libbsc.com/">BSC</a></td>
-      <td>Vulnerable</td>
+      <td>Undisclosed</td>
       <td><a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">2015-11-16</a></td>
       <td>Yes</td>
       <td>None yet</td>
@@ -75,7 +85,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://compressme.net/">CRUSH</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -84,7 +94,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td rowspan="2"><a href="https://github.com/fusiyuan2010/CSC">CSC</a></td>
-      <td rowspan="2">Vulnerable</td>
+      <td rowspan="2">Undisclosed</td>
       <td><a href="https://github.com/fusiyuan2010/CSC/issues/7">2015-10-04</a></td>
       <td>Yes</td>
       <td><a href="https://github.com/fusiyuan2010/CSC/commit/3f0b586cb33216523cbb5130ba911c5d39940a15">2015-12-29</a></td>
@@ -100,7 +110,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/ebiggers/libdeflate">libdeflate</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -109,7 +119,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/centaurean/density">DENSITY</a></td>
-      <td>?</td>
+      <td>Unknown</td>
       <td><a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">2015-11-16</a></td>
       <td>Yes</td>
       <td>?</td>
@@ -127,7 +137,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/davidcatt/FastARI">FastARI</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -145,7 +155,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://freearc.org/Research.aspx">FreeArc</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -154,7 +164,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/google/gipfeli">Gipfeli</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -163,7 +173,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://encode.ru/threads/1909-Tree-alpha-v0-1-download">GLZA</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -172,7 +182,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/atomicobject/heatshrink">Heatshrink</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -181,7 +191,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://software.intel.com/en-us/articles/igzip-a-high-performance-deflate-compressor-with-optimizations-for-genomic-data">igzip</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -190,7 +200,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://software.intel.com/en-us/node/503340">IPP</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -224,7 +234,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/anthrotype/lzcomp/tree/master/mtx">lzcomp</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -233,7 +243,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://liblzf.plan9.de/">LZF</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -242,7 +252,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://liblzg.bitsnbites.eu/">LZG</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -251,7 +261,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/richgel999/lzham_codec/">LZHAM</a></td>
-      <td>Vulnerable</td>
+      <td>Undisclosed</td>
       <td><a href="http://encode.ru/threads/2384-Fuzz-testing?p=45742&viewfull=1#post45742">2015-11-25</a></td>
       <td>Yes</td>
       <td>No</td>
@@ -260,7 +270,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.matcode.com/lzmat.htm">LZMAT</a></td>
-      <td>Vulnerable</td>
+      <td>Abandoned</td>
       <td>2013-09-11</td>
       <td>Yes</td>
       <td></td>
@@ -269,7 +279,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://en.wikipedia.org/wiki/LZJB">LZJB</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -278,7 +288,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://tukaani.org/xz/">LZMA</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -287,7 +297,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.oberhumer.com/opensource/lzo/">LZO</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -296,7 +306,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.oberhumer.com/products/lzo-professional/">LZO Professional</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -305,7 +315,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://sites.google.com/site/powturbo/">LzTurbo</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -314,7 +324,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/mathieuchartier/mcm">MCM</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -323,7 +333,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/coderforlife/ms-compress/">ms-compress</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -332,7 +342,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://ncompress.sourceforge.net/">ncompress</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -341,7 +351,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/johnezang/pithy">Pithy</a></td>
-      <td>Vulnerable</td>
+      <td>Abandoned</td>
       <td>2015-11-26</td>
       <td>Yes</td>
       <td></td>
@@ -350,7 +360,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.quicklz.com/">QuickLZ</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -359,7 +369,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://1wt.eu/projects/libslz/">SLZ</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -368,7 +378,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://google.github.io/snappy/">Snappy</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -377,7 +387,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.radgametools.com/oodle.htm">Oodle</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -386,7 +396,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/ShaneWF/wflz">wfLZ</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -395,7 +405,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://wimlib.net/">wimlib</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -404,7 +414,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://msdn.microsoft.com/en-us/library/windows/hardware/ff552127%28v=vs.85%29.aspx">Windows API</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -431,7 +441,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/Dead2/zlib-ng/">zlib-ng</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -440,7 +450,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/richox/libzling">zling</a></td>
-      <td></td>
+      <td>OK</td>
       <td><a href="https://github.com/richox/libzling/issues/10">2015-02-11</a></td>
       <td>Yes</td>
       <td><a href="https://github.com/richox/libzling/commit/3028e100e5983219998fd08f9df53ba80be47429">2015-12-24</a></td>
@@ -449,7 +459,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/google/zopfli">Zopfli</a></td>
-      <td></td>
+      <td>Unknown</td>
       <td></td>
       <td></td>
       <td></td>
@@ -458,7 +468,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://mattmahoney.net/dc/zpaq.html">zpaq</a></td>
-      <td>OK</td>
+      <td>OK [1]</td>
       <td>2015-02-11</td>
       <td>Yes</td>
       <td><a href="https://github.com/zpaq/zpaq/commit/176df1f453a9bcebc794bb928e5aff1c9e9d5585">2015-02-18</a></td>
@@ -491,3 +501,5 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
   </tbody>
 </table>
+
+[1] ZPAQ allows the user to embed a decompressor written in ZPAQL in the archive.  This lets people experiment with new algorithms while maintaining compatibility with stock ZPAQ, but it means it is possible to create a decompressor with an infinite loop, and it is [impossible](https://en.wikipedia.org/wiki/Halting_problem) for ZPAQ to detect.
