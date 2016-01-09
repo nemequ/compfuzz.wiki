@@ -67,7 +67,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://libbsc.com/">BSC</a></td>
-      <td>Undisclosed</td>
+      <td><em>Undisclosed</em></td>
       <td><a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">2015-11-16</a></td>
       <td>Yes</td>
       <td>None yet</td>
@@ -94,7 +94,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td rowspan="2"><a href="https://github.com/fusiyuan2010/CSC">CSC</a></td>
-      <td rowspan="2">Undisclosed</td>
+      <td rowspan="2"><em>Undisclosed</em></td>
       <td><a href="https://github.com/fusiyuan2010/CSC/issues/7">2015-10-04</a></td>
       <td>Yes</td>
       <td><a href="https://github.com/fusiyuan2010/CSC/commit/3f0b586cb33216523cbb5130ba911c5d39940a15">2015-12-29</a></td>
@@ -128,7 +128,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://bitbucket.org/attila_afra/doboz">Doboz</a></td>
-      <td>Vulnerable</td>
+      <td><strong>Vulnerable</strong></td>
       <td>2015-11-21</td>
       <td>Yes</td>
       <td>None yet</td>
@@ -261,7 +261,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/richgel999/lzham_codec/">LZHAM</a></td>
-      <td>Undisclosed</td>
+      <td><em>Undisclosed</em></td>
       <td><a href="http://encode.ru/threads/2384-Fuzz-testing?p=45742&viewfull=1#post45742">2015-11-25</a></td>
       <td>Yes</td>
       <td>No</td>
@@ -270,7 +270,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="http://www.matcode.com/lzmat.htm">LZMAT</a></td>
-      <td>Abandoned</td>
+      <td><em><strong>Abandoned</strong></em></td>
       <td>2013-09-11</td>
       <td>Yes</td>
       <td></td>
@@ -351,7 +351,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/johnezang/pithy">Pithy</a></td>
-      <td>Abandoned</td>
+      <td><em><strong>Abandoned</strong></em></td>
       <td>2015-11-26</td>
       <td>Yes</td>
       <td></td>
