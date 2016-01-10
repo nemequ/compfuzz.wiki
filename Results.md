@@ -70,7 +70,7 @@ least one attempt at fuzzing, and that there are currently no
       <td><em>Undisclosed</em></td>
       <td><a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">2015-11-16</a></td>
       <td>Yes</td>
-      <td>None yet</td>
+      <td></td>
       <td>m^2</td>
     </tr>
 
@@ -119,10 +119,10 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td><a href="https://github.com/centaurean/density">DENSITY</a></td>
-      <td>Unknown</td>
-      <td><a href="https://extrememoderate.wordpress.com/2015/11/16/fuzz-testing-compressors/">2015-11-16</a></td>
+      <td><strong>Vulnerable</strong></td>
+      <td><a href="http://encode.ru/threads/1841-SHARC-DENSITY-news-and-updates?p=45468&viewfull=1#post45468">2015-11-03</a></td>
       <td>Yes</td>
-      <td>?</td>
+      <td></td>
       <td>m^2</td>
     </tr>
 
@@ -467,12 +467,19 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
-      <td><a href="http://mattmahoney.net/dc/zpaq.html">zpaq</a></td>
-      <td>OK [1]</td>
+      <td rowspan="2"><a href="http://mattmahoney.net/dc/zpaq.html">zpaq</a></td>
+      <td rowspan="2"><em>Undisclosed</em></td>
       <td>2015-02-11</td>
       <td>Yes</td>
       <td><a href="https://github.com/zpaq/zpaq/commit/176df1f453a9bcebc794bb928e5aff1c9e9d5585">2015-02-18</a></td>
       <td>Evan Nemerson</td>
+    </tr>
+
+    <tr>
+      <td>2015-11-17</td>
+      <td>Yes</td>
+      <td></td>
+      <td>m^2</td>
     </tr>
 
     <tr>
