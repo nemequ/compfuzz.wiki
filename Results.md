@@ -94,7 +94,7 @@ least one attempt at fuzzing, and that there are currently no
 
     <tr>
       <td rowspan="2"><a href="https://github.com/fusiyuan2010/CSC">CSC</a></td>
-      <td rowspan="2"><em>Undisclosed</em></td>
+      <td rowspan="2"></td>
       <td><a href="https://github.com/fusiyuan2010/CSC/issues/7">2015-10-04</a></td>
       <td>Yes</td>
       <td><a href="https://github.com/fusiyuan2010/CSC/commit/3f0b586cb33216523cbb5130ba911c5d39940a15">2015-12-29</a></td>
@@ -102,9 +102,9 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
-      <td><a href="https://github.com/fusiyuan2010/CSC/issues/7">2016-01-06</a></td>
+      <td><a href="https://github.com/fusiyuan2010/CSC/issues/7#issuecomment-169407859">2016-01-06</a></td>
       <td>Yes</td>
-      <td></td>
+      <td><a href="https://github.com/fusiyuan2010/CSC/commit/02052640b2b937b4457331837a773ebfca9d7dae">2016-01-11</a></td>
       <td>Evan Nemerson</td>
     </tr>
 
