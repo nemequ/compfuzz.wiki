@@ -314,6 +314,15 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="https://github.com/ConorStokes/LZSSE">LZSSE</a></td>
+      <td>Unknown</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://sites.google.com/site/powturbo/">LzTurbo</a></td>
       <td>Unknown</td>
       <td></td>
