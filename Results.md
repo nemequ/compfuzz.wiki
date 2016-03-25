@@ -287,6 +287,15 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="https://github.com/unwind/lzjb-stream/">lzjb-stream</a></td>
+      <td>Unknown</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="http://tukaani.org/xz/">LZMA</a></td>
       <td>Unknown</td>
       <td></td>
