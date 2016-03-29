@@ -384,6 +384,14 @@ least one attempt at fuzzing, and that there are currently no
       <td></td>
       <td></td>
     </tr>
+    <tr>
+      <td><a href="http://scz-compress.sourceforge.net/">SCZ</a></td>
+      <td>Unknown</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
 
     <tr>
       <td><a href="http://1wt.eu/projects/libslz/">SLZ</a></td>
