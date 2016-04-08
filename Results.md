@@ -368,6 +368,15 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
+      <td><a href="http://www.radgametools.com/oodle.htm">Oodle</a></td>
+      <td>Unknown</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
       <td><a href="https://github.com/johnezang/pithy">Pithy</a></td>
       <td><em><strong>Abandoned</strong></em></td>
       <td>2015-11-26</td>
@@ -412,7 +421,7 @@ least one attempt at fuzzing, and that there are currently no
     </tr>
 
     <tr>
-      <td><a href="http://www.radgametools.com/oodle.htm">Oodle</a></td>
+      <td><a href="http://www.compressconsult.com/szip/">szip</a></td>
       <td>Unknown</td>
       <td></td>
       <td></td>
